@@ -1,0 +1,9 @@
+lec2
+variables and dattyepes
+let ,var ,const
+datatpes 
+1.primitive datatype(number , string, boolen , undefined, null , bigint)
+2.non primitive data types 
+Lec-3
+classes
+house -  blue print,
